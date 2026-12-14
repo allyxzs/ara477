@@ -1,0 +1,115 @@
+{
+  "versao": 1,
+  "sessoes": [
+    {
+      "id": "demo-01",
+      "tarefa": "Revisar capítulo 3",
+      "fase": "foco",
+      "inicio": "2026-12-14T09:00:00-03:00",
+      "fim": "2026-12-14T09:25:00-03:00",
+      "duracaoSeg": 1500,
+      "concluida": true,
+      "ciclo": 1
+    },
+    {
+      "id": "demo-02",
+      "tarefa": "",
+      "fase": "pausa",
+      "inicio": "2026-12-14T09:25:00-03:00",
+      "fim": "2026-12-14T09:30:00-03:00",
+      "duracaoSeg": 300,
+      "concluida": true,
+      "ciclo": 1
+    },
+    {
+      "id": "demo-03",
+      "tarefa": "Corrigir testes",
+      "fase": "foco",
+      "inicio": "2026-12-14T09:30:00-03:00",
+      "fim": "2026-12-14T09:55:00-03:00",
+      "duracaoSeg": 1500,
+      "concluida": true,
+      "ciclo": 2
+    },
+    {
+      "id": "demo-04",
+      "tarefa": "",
+      "fase": "pausa",
+      "inicio": "2026-12-14T09:55:00-03:00",
+      "fim": "2026-12-14T10:00:00-03:00",
+      "duracaoSeg": 300,
+      "concluida": true,
+      "ciclo": 2
+    },
+    {
+      "id": "demo-05",
+      "tarefa": "Corrigir testes",
+      "fase": "foco",
+      "inicio": "2026-12-14T10:00:00-03:00",
+      "fim": "2026-12-14T10:25:00-03:00",
+      "duracaoSeg": 1500,
+      "concluida": true,
+      "ciclo": 3
+    },
+    {
+      "id": "demo-06",
+      "tarefa": "",
+      "fase": "pausa",
+      "inicio": "2026-12-14T10:25:00-03:00",
+      "fim": "2026-12-14T10:30:00-03:00",
+      "duracaoSeg": 300,
+      "concluida": true,
+      "ciclo": 3
+    },
+    {
+      "id": "demo-07",
+      "tarefa": "Escrever README",
+      "fase": "foco",
+      "inicio": "2026-12-14T10:30:00-03:00",
+      "fim": "2026-12-14T10:55:00-03:00",
+      "duracaoSeg": 1500,
+      "concluida": true,
+      "ciclo": 4
+    },
+    {
+      "id": "demo-08",
+      "tarefa": "",
+      "fase": "pausa-longa",
+      "inicio": "2026-12-14T10:55:00-03:00",
+      "fim": "2026-12-14T11:10:00-03:00",
+      "duracaoSeg": 900,
+      "concluida": true,
+      "ciclo": 4
+    },
+    {
+      "id": "demo-09",
+      "tarefa": "Escrever README",
+      "fase": "foco",
+      "inicio": "2026-12-14T11:10:00-03:00",
+      "fim": "2026-12-14T11:35:00-03:00",
+      "duracaoSeg": 1500,
+      "concluida": true,
+      "ciclo": 1
+    },
+    {
+      "id": "demo-10",
+      "tarefa": "",
+      "fase": "pausa",
+      "inicio": "2026-12-14T11:35:00-03:00",
+      "fim": "2026-12-14T11:40:00-03:00",
+      "duracaoSeg": 300,
+      "concluida": true,
+      "ciclo": 1
+    },
+    {
+      "id": "demo-11",
+      "tarefa": "Planejar semana",
+      "fase": "foco",
+      "inicio": "2026-12-14T11:40:00-03:00",
+      "fim": "2026-12-14T11:55:00-03:00",
+      "duracaoSeg": 900,
+      "concluida": false,
+      "ciclo": 2
+    }
+  ]
+}
