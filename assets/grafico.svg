@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="ARA 477 Foco: timer mecânico e 125 minutos de foco concluídos em 5 focos na manhã da demo">
+  <defs>
+    <pattern id="azulejo" width="54" height="54" patternUnits="userSpaceOnUse">
+      <rect width="54" height="54" fill="#e9f0ea"/>
+      <rect x="1" y="1" width="52" height="52" fill="#f4f8f3"/>
+      <circle cx="27" cy="27" r="3" fill="#cfe0d2"/>
+    </pattern>
+    <radialGradient id="esmalte" cx="0.38" cy="0.32" r="0.9">
+      <stop offset="0" stop-color="#fdf6e3"/>
+      <stop offset="0.75" stop-color="#f3e5c3"/>
+      <stop offset="1" stop-color="#e2cfa3"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .titulo { font: 700 30px Georgia, 'Times New Roman', serif; fill: #33302a; }
+    .subtitulo { font: 16px Georgia, serif; fill: #6b6250; }
+    .rotulo { font: 600 15px Georgia, serif; fill: #33302a; }
+    .valor { font: 14px Georgia, serif; fill: #6b6250; }
+    .numero { font: 700 17px Georgia, serif; fill: #33302a; }
+    .marca { stroke: #33302a; stroke-width: 3; stroke-linecap: round; }
+    .rodape { font: 14px Georgia, serif; fill: #fdf6e3; }
+  </style>
+  <rect width="820" height="386" fill="url(#azulejo)"/>
+  <rect y="386" width="820" height="74" fill="#8a613c"/>
+  <rect y="386" width="820" height="8" fill="#a67c52"/>
+  <text x="36" y="52" class="titulo">ARA 477 · Foco</text>
+  <text x="38" y="80" class="subtitulo">Gire a corda, foque até o sino — a manhã de 2026-12-14</text>
+  <ellipse cx="205" cy="416" rx="120" ry="14" fill="#00000022"/>
+  <path d="M 135 384 l -16 34 h 40 l 8 -30 Z" fill="#7a4a2b"/>
+  <path d="M 275 384 l 16 34 h -40 l -8 -30 Z" fill="#7a4a2b"/>
+  <circle cx="205" cy="262" r="142" fill="#c0392b"/>
+  <circle cx="205" cy="262" r="142" fill="none" stroke="#922b21" stroke-width="4"/>
+  <circle cx="205" cy="262" r="128" fill="url(#esmalte)" stroke="#b8a888" stroke-width="2"/>
+  <path d="M 205 262 L 205.00 152.00 A 110 110 0 0 1 260.00 357.26 Z" fill="#e74c3c" opacity="0.82"/>
+    <line x1="205.00" y1="140.00" x2="205.00" y2="154.00" class="marca"/>
+    <text x="205.00" y="180.00" class="numero" text-anchor="middle">0</text>
+    <line x1="266.00" y1="156.34" x2="259.00" y2="168.47" class="marca"/>
+    <text x="249.00" y="191.79" class="numero" text-anchor="middle">5</text>
+    <line x1="310.66" y1="201.00" x2="298.53" y2="208.00" class="marca"/>
+    <text x="281.21" y="224.00" class="numero" text-anchor="middle">10</text>
+    <line x1="327.00" y1="262.00" x2="313.00" y2="262.00" class="marca"/>
+    <text x="293.00" y="268.00" class="numero" text-anchor="middle">15</text>
+    <line x1="310.66" y1="323.00" x2="298.53" y2="316.00" class="marca"/>
+    <text x="281.21" y="312.00" class="numero" text-anchor="middle">20</text>
+    <line x1="266.00" y1="367.66" x2="259.00" y2="355.53" class="marca"/>
+    <text x="249.00" y="344.21" class="numero" text-anchor="middle">25</text>
+    <line x1="205.00" y1="384.00" x2="205.00" y2="370.00" class="marca"/>
+    <text x="205.00" y="356.00" class="numero" text-anchor="middle">30</text>
+    <line x1="144.00" y1="367.66" x2="151.00" y2="355.53" class="marca"/>
+    <text x="161.00" y="344.21" class="numero" text-anchor="middle">35</text>
+    <line x1="99.34" y1="323.00" x2="111.47" y2="316.00" class="marca"/>
+    <text x="128.79" y="312.00" class="numero" text-anchor="middle">40</text>
+    <line x1="83.00" y1="262.00" x2="97.00" y2="262.00" class="marca"/>
+    <text x="117.00" y="268.00" class="numero" text-anchor="middle">45</text>
+    <line x1="99.34" y1="201.00" x2="111.47" y2="208.00" class="marca"/>
+    <text x="128.79" y="224.00" class="numero" text-anchor="middle">50</text>
+    <line x1="144.00" y1="156.34" x2="151.00" y2="168.47" class="marca"/>
+    <text x="161.00" y="191.79" class="numero" text-anchor="middle">55</text>
+  <polygon points="194,108 216,108 205,130" fill="#33302a"/>
+  <circle cx="205" cy="262" r="26" fill="#c0392b" stroke="#922b21" stroke-width="3"/>
+  <circle cx="205" cy="262" r="9" fill="#fdf6e3"/>
+  <text x="205" y="320" class="rotulo" text-anchor="middle">25:00 de foco</text>
+  <text x="428" y="140" class="rotulo">Minutos por tarefa</text>
+    <text x="428" y="176" class="rotulo">Corrigir testes</text>
+    <rect x="428" y="184" width="270" height="20" rx="4" fill="#c0392b"/>
+    <text x="706" y="199" class="valor">50 min · 2 foco(s)</text>
+    <text x="428" y="238" class="rotulo">Escrever README</text>
+    <rect x="428" y="246" width="270" height="20" rx="4" fill="#c0392b"/>
+    <text x="706" y="261" class="valor">50 min · 2 foco(s)</text>
+    <text x="428" y="300" class="rotulo">Revisar capítulo 3</text>
+    <rect x="428" y="308" width="135" height="20" rx="4" fill="#c0392b"/>
+    <text x="571" y="323" class="valor">25 min · 1 foco(s)</text>
+    <text x="428" y="362" class="rotulo">Planejar semana</text>
+    <rect x="428" y="370" width="81" height="20" rx="4" fill="#b8a888"/>
+    <text x="517" y="385" class="valor">15 min · 0 foco(s)</text>
+  <text x="410" y="428" class="rodape" text-anchor="middle">5 de 6 focos concluídos · 125 min de foco · 4 pausas curtas + 1 longa (35 min) · 83,3% de conclusão</text>
+</svg>
